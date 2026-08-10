@@ -1,0 +1,6 @@
+{
+  "name": "Payment Soundbox",
+  "description": "A merchant payment notification sound box that automatically detects incoming UPI/bank payments and announces received amounts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
